@@ -1,0 +1,10 @@
+{
+  "name": "Наши списки",
+  "short_name": "Списки",
+  "lang": "ru",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f2f2f7",
+  "theme_color": "#3f7fd0",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
